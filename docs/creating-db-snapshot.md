@@ -2,7 +2,7 @@
 
 ### Pre-requisite
 
-You must first prepare the Okteto cluster and enable Volume Snapshots. See the official documention for [Volume Snapshots](https://www.okteto.com/docs/enterprise/administration/volume-snapshots/) for more information.
+You must first prepare the Okteto cluster and enable Volume Snapshots. See the official documention for [Volume Snapshots](https://www.okteto.com/docs/self-hosted/install/volume-snapshots/) for more information.
 
 ### Prepare data
 
