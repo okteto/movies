@@ -1,10 +1,10 @@
 ## Preview demo using a database snapshot
 
-This will demonstrate how to use [Volume Snapshots](https://www.okteto.com/docs/enterprise/administration/volume-snapshots/) with Okteto. The PostgreSQL database has fake "production" user data in it that is loaded on startup. We can configure the preview environments to skip loading that data and use a snapshot with data for development instead.
+This will demonstrate how to use [Volume Snapshots](https://www.okteto.com/docs/self-hosted/install/volume-snapshots/) with Okteto. The PostgreSQL database has fake "production" user data in it that is loaded on startup. We can configure the preview environments to skip loading that data and use a snapshot with data for development instead.
 
 ### Pre-Requisites
 
-- The Okteto cluster is prepared for Volume Snapshots, and the feature is enabled. See [Volume Snapshots documentation](https://www.okteto.com/docs/enterprise/administration/volume-snapshots/).
+- The Okteto cluster is prepared for Volume Snapshots, and the feature is enabled. See [Volume Snapshots documentation](https://www.okteto.com/docs/self-hosted/install/volume-snapshots/).
 - A VolumeSnapshot of the postgresql has been created. See [Creating a test database snapshot](creating-db-snapshot.md) for an example.
 
 ### Update preview YAML to use a snapshot
