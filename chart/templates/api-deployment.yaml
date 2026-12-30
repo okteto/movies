@@ -56,7 +56,9 @@ spec:
               containerPort: 8080
               protocol: TCP
           livenessProbe:
-            periodSeconds: 1
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 6
             httpGet:
               path: /api/healthz
               port: 8080
